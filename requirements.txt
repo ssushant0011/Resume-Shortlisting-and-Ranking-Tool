@@ -34,7 +34,7 @@ spacy==2.3.5
 spicy==0.16.0
 srsly==1.0.5
 thinc==7.4.5
-tqdm==4.54.1
+tqdm==4.66.3
 urllib3==1.26.2
 wasabi==0.8.0
 flask
